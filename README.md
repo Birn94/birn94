@@ -1,4 +1,6 @@
-![badge](https://img.shields.io/badge/V1RUS_IS-H3R3!-red)
+<p align="center">
+<img src="https://img.shields.io/badge/V1RUS_IS-H3R3!-red" alt="badge">
+</p>
 
 | | |
 | :--- | :--- |
